@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quiénes Somos - SnapNotes</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">SnapNotes</h1>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="quienes.html" class="active">Quiénes somos</a></li>
+        <li><a href="producto.html">Producto</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+    </nav>
+  </header>
+
+  <!-- HERO CON FONDO -->
+  <section class="quienes-bg" role="img" aria-label="Equipo SnapNotes">
+    <div class="overlay"></div>
+    <div class="hero-text">
+      <h2>Conocé al equipo detrás de <span>SnapNotes</span></h2>
+      <p>Un grupo de jóvenes apasionados por la tecnología, la educación y la innovación.</p>
+    </div>
+  </section>
+
+  <main class="content">
+    <!-- HISTORIA -->
+    <section class="info-quienes" aria-labelledby="historia">
+      <h2 id="historia">Nuestra historia</h2>
+      <p>SnapNotes nació como un proyecto académico con el objetivo de optimizar la manera en que los estudiantes conservan y acceden a sus apuntes. Gracias a la integración entre un cuaderno inteligente y una aplicación móvil, logramos unir lo mejor del mundo analógico y digital.</p>
+      <p>Hoy trabajamos para hacer que el aprendizaje sea más accesible, práctico y sostenible para todos.</p>
+    </section>
+
+    <!-- EQUIPO DE DESARROLLO -->
+    <section class="equipo" aria-labelledby="equipo">
+      <h2 id="equipo">Nuestro equipo</h2>
+
+      <div class="team-container">
+        <!-- EJEMPLO 1 -->
+        <article class="member" aria-label="Nazareno Apicella">
+          <div class="member-photo">
+            <img src="nazareno.jpg" alt="Foto de Nazareno Apicella">
+          </div>
+          <h3>Nazareno Apicella</h3>
+          <p>Gerente de Proyecto</p>
+        </article>
+
+        <!-- EJEMPLO 2 -->
+        <article class="member" aria-label="Uziel Morelli">
+          <div class="member-photo">
+            <img src="uziel.jpg" alt="Foto de Uziel Morelli">
+          </div>
+          <h3>Uziel Morelli</h3>
+          <p>Responsable de Producto</p>
+        </article>
+
+        <!-- EJEMPLO 3 -->
+        <article class="member" aria-label="Valentina Gómez">
+          <div class="member-photo">
+            <img src="valentina.jpg" alt="Foto de Valentina Gómez">
+          </div>
+          <h3>Valentina Gómez</h3>
+          <p>Diseñadora UI/UX</p>
+        </article>
+
+        <!-- EJEMPLO 4 -->
+        <article class="member" aria-label="Martín Ríos">
+          <div class="member-photo">
+            <img src="martin.jpg" alt="Foto de Martín Ríos">
+          </div>
+          <h3>Martín Ríos</h3>
+          <p>Programador Full Stack</p>
+        </article>
+
+        <!-- EJEMPLO 5 -->
+        <article class="member" aria-label="Lautaro Fernández">
+          <div class="member-photo">
+            <img src="lautaro.jpg" alt="Foto de Lautaro Fernández">
+          </div>
+          <h3>Lautaro Fernández</h3>
+          <p>Marketing y Comunicación</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- MISIÓN Y VISIÓN -->
+    <section class="mision-vision" aria-label="Misión y Visión">
+      <div class="mv">
+        <h3>💡 Misión</h3>
+        <p>Facilitar la digitalización y organización de apuntes manuscritos mediante tecnología OCR de última generación.</p>
+      </div>
+
+      <div class="mv">
+        <h3>🚀 Visión</h3>
+        <p>Convertirnos en una herramienta esencial para estudiantes, docentes y profesionales del aprendizaje moderno.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 SnapNotes | Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
