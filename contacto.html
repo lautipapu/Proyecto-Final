@@ -15,7 +15,7 @@
         <li><a href="index.html">Inicio</a></li>
         <li><a href="quienes.html">Quiénes somos</a></li>
         <li><a href="producto.html">Producto</a></li>
-        <li><a href="contacto.html" class="active">Contacto</a></li>
+        <li><a href="contacto.html" class="active" aria-current="page">Contacto</a></li>
       </ul>
       <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
     </nav>
@@ -29,13 +29,13 @@
       <div class="contact-grid">
         <form id="contactForm" class="contact-form" novalidate>
           <label for="nombre">Nombre</label>
-          <input id="nombre" type="text" required>
+          <input id="nombre" type="text" placeholder="Tu nombre" required aria-required="true">
 
           <label for="email">Correo electrónico</label>
-          <input id="email" type="email" required>
+          <input id="email" type="email" placeholder="Tu correo electrónico" required aria-required="true">
 
           <label for="mensaje">Mensaje</label>
-          <textarea id="mensaje" rows="5" required></textarea>
+          <textarea id="mensaje" rows="5" placeholder="Escribe tu mensaje aquí" required aria-required="true"></textarea>
 
           <button type="submit" class="btn">Enviar</button>
         </form>
@@ -43,11 +43,11 @@
         <aside class="contact-info" aria-label="Información de contacto">
           <div class="info-card">
             <h4>Correo</h4>
-            <p>snapnotesoficial@gmail.com</p>
+            <p><a href="mailto:snapnotesoficial@gmail.com">snapnotesoficial@gmail.com</a></p>
           </div>
           <div class="info-card">
             <h4>Redes</h4>
-            <p>@SnapNotes_Oficial</p>
+            <p><a href="https://twitter.com/SnapNotes_Oficial" target="_blank">@SnapNotes_Oficial</a></p>
           </div>
           <div class="info-card">
             <h4>Soporte</h4>

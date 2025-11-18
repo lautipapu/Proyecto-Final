@@ -31,6 +31,28 @@
     </div>
   </section>
 
+<!-- Sección superpuesta para galería y carrito -->
+<div class="overlay-product">
+  <div class="overlay-content">
+  <div class="gallery">
+  <img src="Temp1.webp" alt="Producto 1" class="active">
+  <div class="thumbnails">
+  <img src="Temp1.webp" alt="Producto 1">
+  <img src="temp2.webp" alt="Producto 2">
+  <img src="temp2.webp" alt="Producto 3">
+  </div>
+  </div>
+  <div class="purchase">
+  <h2>SnapNotes</h2>
+  <p>Cuaderno inteligente + App móvil</p>
+  <p class="price">$29.999</p>
+  <button class="btn add-to-cart">Agregar al carrito</button>
+
+  </div>
+  </div>
+  </div>
+
+
   <main class="producto-content" id="detalle">
     <h2>¿Cómo funciona SnapNotes?</h2>
     <p>SnapNotes combina un cuaderno físico optimizado para OCR y una app móvil que reconoce la escritura, clasifica y sincroniza tus apuntes. Es ideal para estudiantes, docentes y autodidactas.</p>
@@ -55,4 +77,22 @@
     <p>© 2025 SnapNotes | Todos los derechos reservados.</p>
   </footer>
 </body>
+<script>
+  // Cambio de imagen en miniaturas
+  document.querySelectorAll('.thumbnails img').forEach((thumb) => {
+    thumb.addEventListener('click', () => {
+      document.querySelector('.gallery > img').src = thumb.src;
+    });
+  });
+</script>
+
+<script>
+  // Redirigir al login al hacer clic en agregar al carrito
+  document.querySelectorAll('.add-to-cart').forEach(btn => {
+    btn.addEventListener('click', () => {
+      window.location.href = "login.html";
+    });
+  });
+</script>
+
 </html>
